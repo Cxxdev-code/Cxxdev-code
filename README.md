@@ -88,6 +88,27 @@
 
 # 🏆 Projetos em Destaque
 
+## 📚 BookVerse — Biblioteca Digital Full Stack
+
+🔗 <a href="https://github.com/Cxxdev-code/bookverse">Repositório</a> • 🌐 <a href="https://frontend-ivory-ten-56.vercel.app">Demonstração</a>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Security-JWT-6DB33F?style=flat&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=flat&logo=javascript&logoColor=222"/>
+<img src="https://img.shields.io/badge/MVC-Arquitetura-1565C0?style=flat"/>
+
+</p>
+
+Biblioteca digital full stack com catálogo paginado, busca, filtros, autores, categorias e leitura por PDF ou link externo. A API foi desenvolvida com Spring Boot, autenticação JWT e controle de acesso entre usuários e administradores; o front-end utiliza JavaScript ES Modules organizado em MVC.
+
+**Status:** ✅ Publicado • Em evolução
+
+---
+
 ## ☕ RPG Java
 
 🔗 <a href="https://github.com/Cxxdev-code/rpg-java">Repositório</a>

@@ -150,7 +150,7 @@ Sistema automatizado para monitoramento de vagas, realizando coleta, tratamento 
 
 ---
 
-## ⏱️ APP Study
+## ⏱️ APP Pomodoro
 
 🔗 <a href="https://github.com/Cxxdev-code/APP_Study">Repositório</a>
 

@@ -88,9 +88,31 @@
 
 # 🏆 Projetos em Destaque
 
+## 🏛️ Conde Transparente — Portal das Contas Públicas de Conde-BA
+
+🔗 <a href="https://github.com/Cxxdev-code/conde-transparente">Repositório</a> • 🌐 <a href="https://condetransparente.netlify.app">Demonstração</a>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-Coletor-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white"/>
+
+</p>
+
+Portal que mostra as contas da Prefeitura de Conde-BA em linguagem simples: quanto entrou, quanto saiu, onde o dinheiro foi gasto e se o gasto com pessoal respeita a Lei de Responsabilidade Fiscal. Um coletor em Python busca toda semana os relatórios oficiais do Tesouro Nacional (SICONFI), views SQL organizam os dados e uma API Spring Boot em camadas entrega tudo em JSON, com testes automatizados e deploy em VPS Linux com Docker.
+
+**Status:** ✅ Publicado • Em evolução
+
+---
+
 ## 📚 BookVerse — Biblioteca Digital Full Stack
 
-🔗 <a href="https://github.com/Cxxdev-code/bookverse">Repositório</a> • 🌐 <a href="https://frontend-ivory-ten-56.vercel.app">Demonstração</a>
+🔗 <a href="https://github.com/Cxxdev-code/bookverse">Repositório</a> • 🌐 <a href="https://bookverse.189-24-38-121.sslip.io">Demonstração</a>
 
 <p align="center">
 
